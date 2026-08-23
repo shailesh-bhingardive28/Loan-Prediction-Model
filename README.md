@@ -197,9 +197,9 @@ The project can be further improved by:
 
 **Shailesh Bhingardive**
 
-GitHub: `https://github.com/YOUR_USERNAME`
+GitHub: `https://github.com/shailesh-bhingardive28/Loan-Prediction-Model.git`
 
-LinkedIn: `https://www.linkedin.com/in/YOUR_USERNAME/`
+LinkedIn: `www.linkedin.com/in/shailesh-bhingardive-4869a9225`
 
 ---
 
